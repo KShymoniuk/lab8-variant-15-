@@ -1,0 +1,20 @@
+#variant 15
+
+s = input("Введіть рядок (мінімум 2 цифри): ")
+
+first_digit = -1
+last_digit = -1
+
+#знайти індекси першої і останньої цифри
+for i, ch in enumerate(s):
+    if ch.isdigit():
+        if first_digit == -1:
+            first_digit = i
+        last_digit = i
+
+#якщо знайшли хочаб 2 цифри
+if first_digit != -1 and last_digit != -1 and first_digit < last_digit:
+    result = s[:first_digit+1] + s[last_digit:]
+    print("Результат:", result)
+else:
+    print("У рядку повинно бути щонайменше дві цифри!")

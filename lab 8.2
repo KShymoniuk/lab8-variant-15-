@@ -1,0 +1,14 @@
+s1 = input("Введіть перший рядок слів: ")
+s2 = input("Введіть другий рядок слів: ")
+s3 = input("Введіть третій рядок слів: ")
+
+set1 = set(s1.split())
+set2 = set(s2.split())
+set3 = set(s3.split())
+
+common_words = set1 & set2 & set3
+
+if common_words:
+    print("Спільні слова:", ", ".join(common_words))
+else:
+    print("Спільних слів немає.")
